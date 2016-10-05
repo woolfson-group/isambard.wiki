@@ -1,0 +1,29 @@
+#### v0.5.0
+* Added BUDE 2016 Force Field
+    * Currently is not the default force field so must be enabled by editing the `settings.json` file or rerunning `configure.py`
+    * Bug fixes have also been included so that the default force field now works as intended
+
+#### v0.4.0
+* Loop Closure Functionality
+    * Functions for performing kinematic closure of loops have now been added to `isambard.ampal.loops`
+    * This module uses Metropolis Monte Carlo backbone moves to fit a loop between two regions of protein
+    * The major function is `isambard.loops.fit_loop_between`
+* `join` method has now been separated into `n_join` and `c_join`
+* Socket
+    * Socket functionality is now completely replicated using native ISAMBARD code
+    * The Socket external dependency has been removed
+
+#### v0.3.1
+* New PDB Parser
+    * Much more robust
+    * Allows preprocessing of the PDB file
+    * Easy to add filters to the parsering of the PDB and the generation of the AMPAL object
+* Automatic configuration script `configure.py` added
+    * This generates the settings.json file using user information
+    * Use `python configure.py` to run
+    * Add the `-o` flag if you have existing settings you wish to overwrite
+* `settings.json` has a new general format
+* [CircleCI](https://circleci.com/) has been linked to the ISAMBARD repository
+    * This is a tool for [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration)
+    * Whenever changes are pushed to master CircleCI downloads ISAMBARD and runs the unit tests
+    * There is a badge in the `README.md` detailing the current CircleCI status 
