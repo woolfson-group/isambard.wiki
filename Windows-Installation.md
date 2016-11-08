@@ -1,4 +1,4 @@
-The installation process is reletively involved, but we're hoping to develop a "one click" install method soon.
+The installation process is relatively involved, but we're hoping to develop a "one click" install method soon.
 
 ## 1. Install Python 3
 
