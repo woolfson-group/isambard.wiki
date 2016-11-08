@@ -6,7 +6,9 @@
 ISAMBARD is a Python-based framework for structural analysis and rational design of biomolecules. It is developed and maintained by members of the [Woolfson group](http://www.chm.bris.ac.uk/org/woolfson/index.html), University of Bristol.
 
 ##Contents
-1. [[Installation|Installation]]
+1. Installation
+    1. [[Linux/macOS|Linux/macOS Installation]]
+    1. [[Windows|Windows Installation]]
 1. [[Getting Started|Getting Started]]
 1. [[Examples|Examples]]
     1. [The AMPAL Framework](https://gist.github.com/ChrisWellsWood/adfac8f8cfecdcf2f1d1)
