@@ -1,4 +1,4 @@
-The installation process is relatively involved, but we're hoping to develop a "one click" install method soon.
+The installation process is relatively involved, but we're hoping to develop a "one click" install method soon. If you get stuck during the installation process, please contact us through [Gitter](https://gitter.im/woolfson-group/isambard).
 
 ## 1. Install Python 3
 
