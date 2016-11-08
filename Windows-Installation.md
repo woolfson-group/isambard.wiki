@@ -41,7 +41,7 @@ Then under system variables create a new Variable called `PYTHONPATH` and add th
 
 ## 5. Run `configure.py`
 
-Open either PowerShell or Cmd.exe and to your ISAMBARD folder, then run type `python configure.py` and follow the instructions for setting up ISAMBARD. It will ask for paths to:
+Start the anaconda prompt and run `pip install readline`. Navigate your ISAMBARD folder, then run type `python configure.py` and follow the instructions for setting up ISAMBARD. It will ask for paths to:
 
 1. SCWRL4, which is by default `C:\FCCC\Scwrl4\Scwrl4.exe`.
 2. DSSP, which is just a path to the binary you downloaded, so if you put the file in `C:\Users\**YourUsername**` then enter `C:\Users\**YourUsername**\dssp-**VersionNumber**.win32.exe`.
