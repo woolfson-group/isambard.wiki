@@ -18,8 +18,8 @@ ISAMBARD is a Python-based framework for structural analysis and rational design
         1. [ISAMBARD paper analysis](https://github.com/woolfson-group/isambard_paper_2016)
 1. [Documentation](http://isambard.readthedocs.io/en/latest/?badge=latest)
     1. [[Change Log]]
-1. [[Style Guide|Style Guide]]
-1. [[API Reference|API Reference]]
+1. Contributing 
+    1. [[Style Guide|Style Guide]]
 
 ##Need help?
 If you need assistance with any part of ISAMBARD please feel free to [[contact us|Contact Us]].
