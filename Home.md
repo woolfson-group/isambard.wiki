@@ -1,11 +1,11 @@
-#ISAMBARD
-####Intelligent System for Analysis, Model Building And Rational Design.
+# ISAMBARD
+#### Intelligent System for Analysis, Model Building And Rational Design.
 ***
 
-##Overview
+## Overview
 ISAMBARD is a Python-based framework for structural analysis and rational design of biomolecules. It is developed and maintained by members of the [Woolfson group](http://www.chm.bris.ac.uk/org/woolfson/index.html), University of Bristol.
 
-##Contents
+## Contents
 1. Installation
     1. [[Quick Start]]
 1. Getting Started
@@ -20,5 +20,5 @@ ISAMBARD is a Python-based framework for structural analysis and rational design
 1. Contributing 
     1. [[Style Guide|Style Guide]]
 
-##Need help?
+## Need help?
 If you need assistance with any part of ISAMBARD please feel free to [[contact us|Contact Us]].
