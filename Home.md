@@ -8,6 +8,7 @@ ISAMBARD is a Python-based framework for structural analysis and rational design
 ## Contents
 1. Installation
     1. [[Quick Start]]
+    1. [[Installation Troubleshooting]]
 1. Getting Started
     1. Tutorials
         1. [The AMPAL Framework](https://gist.github.com/ChrisWellsWood/adfac8f8cfecdcf2f1d1)
